@@ -1,0 +1,9 @@
+langgraph>=0.0.40
+langchain>=0.1.0
+langchain-google-genai>=1.0.0
+tavily-python>=0.3.0
+streamlit>=1.30.0
+python-dotenv>=1.0.0
+typing-extensions>=4.5.0
+plotly>=5.18.0
+google-genai>=0.2.0
