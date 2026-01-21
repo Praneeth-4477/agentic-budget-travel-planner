@@ -12,7 +12,7 @@ A sophisticated AI-powered travel assistant built with LangGraph, Google Gemini,
 ### Advanced Features (New!)
 *   **Chat Interface**: Ask follow-up questions about your itinerary (Context-aware).
 *   **Multi-Currency Support**: 15 major currencies (INR, USD, EUR, JPY, etc.) with real-time conversion.
-    *   *Special Feature*: INR budget slider caps at ₹100,000 for local relevance.
+    
 *   **Destination Previews**: AI-generated photorealistic images of your destination using Google Imagen.
 *   **Budget Analytics**: Interactive pie charts and daily spending breakdown (Plotly).
 *   **Seasonal Insights**: Best time to visit recommendations powered by AI.
